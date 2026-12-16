@@ -48,7 +48,7 @@ Mise à jour automatique une fois par mois (le 1er).
 
 ```json
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "updated_at": "...",
   "count": 158,
   "universes": [
@@ -67,18 +67,27 @@ Mise à jour automatique une fois par mois (le 1er).
       "first_release_date": "2001-12-05",
       "last_release_date": "2022-04-13",
       "next_release": { "media_type": "tv", "tmdb_id": 224377, "title": "...", "release_date": "2026-12-25", "date_precision": "day" },
-      "counts": { "movies": 11, "tv": 1, "upcoming": 1 },
+      "counts": { "movies": 12, "tv_series": 1, "tv_seasons": 1, "upcoming": 1 },
       "items": [
         {
-          "order": 1,                 // ordre chronologique de sortie
+          "order": 1,                 // ordre chronologique de sortie (films et saisons mélangés)
           "media_type": "movie",
           "tmdb_id": 671,
           "title": "Harry Potter à l'école des sorciers",
-          "release_date": "2001-12-05",   // "YYYY-MM-DD" ou "YYYY"
-          "date_precision": "day",        // "day" ou "year"
-          "released": true,
-          "season": 4,                    // optionnel, séries : saison concernée
+          "release_date": "2001-12-05",   // "YYYY-MM-DD", "YYYY" ou null
+          "date_precision": "day",        // "day", "year" ou "unknown"
+          "released": true,               // true, false, ou null si inconnu
           "note": "..."                   // optionnel
+        },
+        {
+          "order": 13,
+          "media_type": "tv",
+          "tmdb_id": 224377,              // ID de la SÉRIE TMDB
+          "season": 1,                    // numéro de saison TMDB
+          "title": "Harry Potter (série HBO) – Saison 1",
+          "release_date": "2026-12-25",
+          "date_precision": "day",
+          "released": false
         }
       ],
       "announcements": [            // projets annoncés pas encore présents sur TMDB (pas d'ID)
@@ -88,6 +97,12 @@ Mise à jour automatique une fois par mois (le 1er).
   ]
 }
 ```
+
+### Séries : une saison = un item
+
+Chaque saison d'une série est un item séparé (`media_type: "tv"`, `tmdb_id` de la série, `season`), placé à sa date dans l'ordre chronologique de l'univers, entre les films. Détails TMDB : `GET /3/tv/{tmdb_id}/season/{season}` (date `air_date`, `poster_path` de la saison, sinon celui de la série via `/3/tv/{tmdb_id}`). Pour regrouper à l'affichage, les saisons consécutives d'une même série ont le même `tmdb_id`.
+
+Quand `release_date` est null (date pas encore trouvée), prends `air_date` de la saison sur TMDB ; si TMDB ne connaît pas cette saison, masque l'item. La veille mensuelle complète ces dates au fil du temps.
 
 ### Affiche d'un univers
 

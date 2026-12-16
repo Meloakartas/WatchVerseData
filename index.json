@@ -1,19 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:30:00Z",
+  "updated_at": "2026-12-16T20:09:54Z",
   "base_url": "https://raw.githubusercontent.com/Meloakartas/WatchVerseData/main/",
   "files": {
     "top_films": {
       "path": "top_films.json",
-      "count": 250
+      "count": 250,
+      "schema_version": 1
     },
     "top_series": {
       "path": "top_series.json",
-      "count": 244
+      "count": 244,
+      "schema_version": 1
     },
     "univers": {
       "path": "univers.json",
-      "count": 158
+      "count": 158,
+      "schema_version": 2
     }
   }
 }
