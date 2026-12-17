@@ -1,94 +1,81 @@
 #!/usr/bin/env python3
-"""Trie univers.json par popularité.
+"""Trie univers.json par popularité IMDb.
 
-Score d'un univers = nombre de vues des articles Wikipedia anglais de tous ses
-titres (films et séries, chaque article compté une fois) sur les 12 derniers
-mois complets. Les articles sont trouvés via Wikidata à partir des ID TMDB
-(P4947 films, P4983 séries) ; les vues viennent de l'API Pageviews de Wikimedia
-(agent=user, hors robots).
+Score d'un univers = somme des votes IMDb (numVotes) de tous ses titres, chaque
+film ou série compté une fois (les saisons d'une série partagent ses votes).
+Les ID IMDb sont trouvés via Wikidata à partir des ID TMDB (P4947 films,
+P4983 séries, P345 IMDb) ; les votes viennent du fichier officiel IMDb
+title.ratings.tsv.gz (https://datasets.imdbws.com/, mis à jour chaque jour).
 
 Usage : python3 scripts/popularity.py [chemin/vers/univers.json]
+Si une source est indisponible, l'ordre précédent est conservé et les
+nouveaux univers sont placés à la fin.
 """
-import datetime, json, subprocess, sys, time, urllib.parse
+import datetime, gzip, io, json, subprocess, sys, time
 
 PATH = sys.argv[1] if len(sys.argv) > 1 else 'univers.json'
 UA = 'WatchVerseData/1.0 (monthly popularity ranking; low volume)'
 
-def curl(args):
-    for attempt in range(5):
-        r = subprocess.run(['curl', '-s', '-m', '120', '-A', UA, '-w', '\n%{http_code}'] + args,
-                           capture_output=True, text=True).stdout
-        body, _, code = r.rpartition('\n')
-        if code == '200':
-            return body
-        if code == '404':
-            return None
-        time.sleep(5 * (attempt + 1))
-    raise SystemExit(f'échec réseau ({code}) : {args[-1][:80]}')
+def curl(args, binary=False):
+    for attempt in range(4):
+        r = subprocess.run(['curl', '-s', '-m', '300', '-A', UA, '-w', '\n%{http_code}'] + args, capture_output=True)
+        body, _, code = r.stdout.rpartition(b'\n')
+        if code == b'200':
+            return body if binary else body.decode()
+        time.sleep(10 * (attempt + 1))
+    raise RuntimeError(f'échec réseau ({code.decode()}) : {args[-1][:80]}')
 
-def sitelinks(prop, ids):
+def imdb_ids(prop, ids):
     out = {}
     ids = sorted(ids)
     for i in range(0, len(ids), 300):
         vals = ' '.join(f'"{x}"' for x in ids[i:i + 300])
-        q = (f'SELECT ?id ?art WHERE {{ VALUES ?id {{ {vals} }} ?s wdt:{prop} ?id . '
-             '?art schema:about ?s ; schema:isPartOf <https://en.wikipedia.org/> . }')
+        q = f'SELECT ?id ?imdb WHERE {{ VALUES ?id {{ {vals} }} ?s wdt:{prop} ?id ; wdt:P345 ?imdb . }}'
         d = json.loads(curl(['-H', 'Accept: application/sparql-results+json',
                              '--data-urlencode', 'query=' + q, 'https://query.wikidata.org/sparql']))
         for b in d['results']['bindings']:
-            out[b['id']['value']] = b['art']['value'].split('/wiki/')[1]
+            if b['imdb']['value'].startswith('tt'):
+                out.setdefault(b['id']['value'], b['imdb']['value'])
         time.sleep(1)
     return out
 
-def views(article, start, end):
-    url = ('https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/'
-           f'{article}/monthly/{start}/{end}')
-    body = curl([url])
-    time.sleep(0.15)
-    return sum(x['views'] for x in json.loads(body)['items']) if body else 0
+def order_key(u):
+    return (-u['popularity']['score'], u['id'])
 
 data = json.load(open(PATH, encoding='utf-8'))
-today = datetime.date.today()
-last = today.replace(day=1) - datetime.timedelta(days=1)          # fin du mois précédent
-first = (last.replace(day=1) - datetime.timedelta(days=335)).replace(day=1)  # 12 mois
-start, end = first.strftime('%Y%m%d') + '00', last.strftime('%Y%m%d') + '00'
-
-mv = {str(i['tmdb_id']) for u in data['universes'] for i in u['items'] if i['media_type'] == 'movie'}
-tv = {str(i['tmdb_id']) for u in data['universes'] for i in u['items'] if i['media_type'] == 'tv'}
-art = {('movie', k): v for k, v in sitelinks('P4947', mv).items()}
-art.update({('tv', k): v for k, v in sitelinks('P4983', tv).items()})
-import os
-CACHE = os.environ.get('VIEWS_CACHE')
-cache = json.load(open(CACHE)) if CACHE and os.path.exists(CACHE) else {}
-if os.environ.get('DUMP_ARTICLES'):
-    json.dump(sorted(set(art.values())), open(os.environ['DUMP_ARTICLES'], 'w')); print(start, end); raise SystemExit
 try:
-  for u in data['universes']:
-    arts = {art[(i['media_type'], str(i['tmdb_id']))] for i in u['items'] if (i['media_type'], str(i['tmdb_id'])) in art}
-    for a in arts:
-        if a not in cache:
-            cache[a] = views(a, start, end)
-    u['popularity'] = {'score': sum(cache[a] for a in arts), 'articles': len(arts)}
-except SystemExit as e:
-    # API indisponible (429...) : on garde l'ordre précédent, les nouveaux univers vont à la fin
-    print('Vues indisponibles, ordre précédent conservé :', e)
+    mv = {str(i['tmdb_id']) for u in data['universes'] for i in u['items'] if i['media_type'] == 'movie'}
+    tv = {str(i['tmdb_id']) for u in data['universes'] for i in u['items'] if i['media_type'] == 'tv'}
+    imdb = {('movie', k): v for k, v in imdb_ids('P4947', mv).items()}
+    imdb.update({('tv', k): v for k, v in imdb_ids('P4983', tv).items()})
+    raw = gzip.decompress(curl(['https://datasets.imdbws.com/title.ratings.tsv.gz'], binary=True)).decode()
+    wanted = set(imdb.values())
+    votes = {}
+    for line in raw.splitlines()[1:]:
+        tconst, _, n = line.split('\t')
+        if tconst in wanted:
+            votes[tconst] = int(n)
     for u in data['universes']:
-        u.setdefault('popularity', {'score': 0, 'articles': 0})
+        ids = {imdb[(i['media_type'], str(i['tmdb_id']))] for i in u['items'] if (i['media_type'], str(i['tmdb_id'])) in imdb}
+        u['popularity'] = {'score': sum(votes.get(t, 0) for t in ids), 'titles': len(ids)}
+    data['universes'].sort(key=order_key)
+    stamp = datetime.date.today().isoformat()
+    pop = {'method': "Somme des votes IMDb de tous les titres de l'univers (chaque film ou série compté une fois)",
+           'source': 'IMDb title.ratings (datasets.imdbws.com) + Wikidata pour la correspondance TMDB → IMDb',
+           'computed_on': stamp}
+except Exception as e:
+    print('Source indisponible, ordre précédent conservé :', e)
+    for u in data['universes']:
+        u.setdefault('popularity', {'score': 0, 'titles': 0})
     data['universes'].sort(key=lambda u: u.get('rank', 10**6))
-    for n, u in enumerate(data['universes'], 1):
-        u['rank'] = n
-    json.dump(data, open(PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
-    raise SystemExit(0)
+    pop = data.get('popularity')
 
-data['universes'].sort(key=lambda u: (-u['popularity']['score'], u['id']))
 for n, u in enumerate(data['universes'], 1):
     u['rank'] = n
-# rank et popularity juste après id/name pour la lisibilité
-data['universes'] = [{**{k: u[k] for k in ('rank', 'id', 'name', 'emoji')}, **{k: v for k, v in u.items() if k not in ('rank', 'id', 'name', 'emoji')}} for u in data['universes']]
-pop = {'method': "Vues Wikipedia (anglais, hors robots) cumulées sur les articles de tous les titres de l'univers",
-                      'period': f'{first.isoformat()}/{last.isoformat()}', 'source': 'Wikidata + Wikimedia Pageviews API'}
+data['universes'] = [{**{k: u[k] for k in ('rank', 'id', 'name', 'emoji')},
+                      **{k: v for k, v in u.items() if k not in ('rank', 'id', 'name', 'emoji')}} for u in data['universes']]
 data = {'schema_version': data['schema_version'], 'updated_at': data['updated_at'], 'count': len(data['universes']),
         'popularity': pop, 'universes': data['universes']}
 json.dump(data, open(PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 print('top 10 :', [(u['name'], u['popularity']['score']) for u in data['universes'][:10]])
-print('sans article :', [u['name'] for u in data['universes'] if u['popularity']['articles'] == 0])
+print('sans ID IMDb :', [u['name'] for u in data['universes'] if not u['popularity'].get('titles')])

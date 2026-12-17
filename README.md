@@ -51,7 +51,7 @@ Mise à jour automatique une fois par mois (le 1er).
   "schema_version": 2,
   "updated_at": "...",
   "count": 158,
-  "popularity": { "method": "...", "period": "2025-12-01/2026-11-30", "source": "..." },
+  "popularity": { "method": "...", "source": "...", "computed_on": "2026-12-17" },
   "universes": [                                 // triés par popularité décroissante
     {
       "rank": 1,                                 // rang de popularité (1 = le plus populaire)
@@ -60,7 +60,7 @@ Mise à jour automatique une fois par mois (le 1er).
       "emoji": "🧙",
       "kind": "mixed",                           // "movie", "tv" ou "mixed"
       "status": "upcoming_releases",             // ou "no_announced_release"
-      "popularity": { "score": 12345678, "articles": 13 },
+      "popularity": { "score": 7621839, "titles": 13 },   // somme des votes IMDb
       "tmdb_collection_id": 1241,                // collection TMDB principale, ou null
       "tmdb_collection_ids": [1241],             // collection TMDB du premier film, même partielle
       "poster": {
@@ -103,7 +103,7 @@ Mise à jour automatique une fois par mois (le 1er).
 
 ### Ordre des univers (popularité)
 
-`universes` est trié par `rank`. Le score est le nombre de vues des articles Wikipedia (anglais, hors robots) de tous les titres de l'univers (chaque film ou série compté une fois) sur les 12 derniers mois complets. Articles trouvés via Wikidata à partir des ID TMDB, vues via l'API Pageviews de Wikimedia. Recalcul : `python3 scripts/popularity.py univers.json`, à lancer après chaque mise à jour du fichier ; si l'API est indisponible, le script conserve l'ordre précédent et place les nouveaux univers à la fin.
+`universes` est trié par `rank`. Le score est la somme des votes IMDb de tous les titres de l'univers (chaque film ou série compté une fois, les saisons partagent les votes de leur série), comme pour les tops. Votes : fichier officiel IMDb `title.ratings.tsv.gz` (datasets.imdbws.com) ; correspondance TMDB → IMDb via Wikidata. Recalcul : `python3 scripts/popularity.py univers.json`, à lancer après chaque mise à jour du fichier ; si une source est indisponible, le script conserve l'ordre précédent et place les nouveaux univers à la fin.
 
 ### Séries : une saison = un item
 
