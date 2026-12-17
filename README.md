@@ -51,13 +51,16 @@ Mise à jour automatique une fois par mois (le 1er).
   "schema_version": 2,
   "updated_at": "...",
   "count": 158,
-  "universes": [
+  "popularity": { "method": "...", "period": "2025-12-01/2026-11-30", "source": "..." },
+  "universes": [                                 // triés par popularité décroissante
     {
+      "rank": 1,                                 // rang de popularité (1 = le plus populaire)
       "id": "monde-des-sorciers-harry-potter",   // identifiant stable
       "name": "Monde des sorciers (Harry Potter)",
       "emoji": "🧙",
       "kind": "mixed",                           // "movie", "tv" ou "mixed"
       "status": "upcoming_releases",             // ou "no_announced_release"
+      "popularity": { "score": 12345678, "articles": 13 },
       "tmdb_collection_id": 1241,                // collection TMDB principale, ou null
       "tmdb_collection_ids": [1241],             // collection TMDB du premier film, même partielle
       "poster": {
@@ -97,6 +100,10 @@ Mise à jour automatique une fois par mois (le 1er).
   ]
 }
 ```
+
+### Ordre des univers (popularité)
+
+`universes` est trié par `rank`. Le score est le nombre de vues des articles Wikipedia (anglais, hors robots) de tous les titres de l'univers (chaque film ou série compté une fois) sur les 12 derniers mois complets. Articles trouvés via Wikidata à partir des ID TMDB, vues via l'API Pageviews de Wikimedia. Recalcul : `python3 scripts/popularity.py univers.json`, à lancer après chaque mise à jour du fichier ; si l'API est indisponible, le script conserve l'ordre précédent et place les nouveaux univers à la fin.
 
 ### Séries : une saison = un item
 
