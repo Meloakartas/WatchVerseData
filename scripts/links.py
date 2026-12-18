@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Ajoute à chaque univers de univers.json la liste des univers liés (crossovers).
+
+Source : scripts/links.json (liste éditée à la main, une entrée par paire
+d'univers, avec les titres qui font le lien). Le champ `links` est recalculé
+entièrement à chaque exécution, dans les deux sens.
+Usage : python3 scripts/links.py [univers.json] [scripts/links.json]
+"""
+import json, os, sys
+PATH = sys.argv[1] if len(sys.argv) > 1 else 'univers.json'
+LINKS = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), 'links.json')
+data = json.load(open(PATH, encoding='utf-8'))
+U = {u['id']: u for u in data['universes']}
+items = {}
+for u in data['universes']:
+    for i in u['items']:
+        items[(i['media_type'], i['tmdb_id'], i.get('season'))] = (u['id'], i)
+for u in data['universes']:
+    u['links'] = []
+for l in json.load(open(LINKS, encoding='utf-8')):
+    a, b = U[l['a']], U[l['b']]
+    via = []
+    for v in l['via']:
+        found = items.get((v['media_type'], v['tmdb_id'], v.get('season')))
+        if not found:
+            raise SystemExit(f'titre introuvable dans univers.json : {v}')
+        uid, it = found
+        e = {'universe': uid, 'media_type': it['media_type'], 'tmdb_id': it['tmdb_id']}
+        if it.get('season'): e['season'] = it['season']
+        e.update({'title': it['title'], 'release_date': it['release_date'], 'released': it['released'], 'note': v['note']})
+        via.append(e)
+    via.sort(key=lambda e: e['release_date'] or '9999')
+    a['links'].append({'universe': b['id'], 'name': b['name'], 'via': via})
+    b['links'].append({'universe': a['id'], 'name': a['name'], 'via': via})
+for u in data['universes']:
+    u['links'].sort(key=lambda x: x['universe'])
+json.dump(data, open(PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+print({u['id']: [x['universe'] for x in u['links']] for u in data['universes'] if u['links']})

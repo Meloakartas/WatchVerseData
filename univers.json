@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T10:52:52Z",
+  "updated_at": "2026-12-18T09:59:18Z",
   "count": 158,
   "popularity": {
     "method": "Somme des votes IMDb de tous les titres de l'univers (chaque film ou série compté une fois)",
     "source": "IMDb title.ratings (datasets.imdbws.com) + Wikidata pour la correspondance TMDB → IMDb",
-    "computed_on": "2026-12-17"
+    "computed_on": "2026-12-18"
   },
   "universes": [
     {
@@ -510,9 +510,50 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 30877420,
+        "score": 30945320,
         "titles": 45
-      }
+      },
+      "links": [
+        {
+          "universe": "spider-man-hors-mcu",
+          "name": "Spider-Man (hors MCU)",
+          "via": [
+            {
+              "universe": "marvel-mcu",
+              "media_type": "movie",
+              "tmdb_id": 634649,
+              "title": "Spider-Man: No Way Home",
+              "release_date": "2021-12-15",
+              "released": true,
+              "note": "Les Spider-Man de Tobey Maguire et Andrew Garfield, et leurs méchants, rejoignent le MCU."
+            }
+          ]
+        },
+        {
+          "universe": "x-men-fox",
+          "name": "X-Men (Fox)",
+          "via": [
+            {
+              "universe": "marvel-mcu",
+              "media_type": "movie",
+              "tmdb_id": 533535,
+              "title": "Deadpool & Wolverine",
+              "release_date": "2024-07-24",
+              "released": true,
+              "note": "Deadpool et Wolverine (Fox) entrent dans le MCU, avec de nombreux personnages des films Fox."
+            },
+            {
+              "universe": "marvel-mcu",
+              "media_type": "movie",
+              "tmdb_id": 1003596,
+              "title": "Avengers: Doomsday",
+              "release_date": "2026-12-18",
+              "released": false,
+              "note": "Les X-Men des films Fox (Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer…) participent au film."
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 2,
@@ -812,9 +853,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 12005861,
+        "score": 12007645,
         "titles": 17
-      }
+      },
+      "links": []
     },
     {
       "rank": 3,
@@ -986,9 +1028,26 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 11727438,
+        "score": 11729367,
         "titles": 13
-      }
+      },
+      "links": [
+        {
+          "universe": "dc",
+          "name": "DC",
+          "via": [
+            {
+              "universe": "dc",
+              "media_type": "movie",
+              "tmdb_id": 298618,
+              "title": "The Flash",
+              "release_date": "2023-06-14",
+              "released": true,
+              "note": "Le Batman de Michael Keaton (films de Tim Burton) revient aux côtés de Flash."
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 4,
@@ -1133,9 +1192,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 9320500,
+        "score": 9321916,
         "titles": 9
-      }
+      },
+      "links": []
     },
     {
       "rank": 5,
@@ -1308,9 +1368,35 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 8546417,
+        "score": 8548631,
         "titles": 14
-      }
+      },
+      "links": [
+        {
+          "universe": "marvel-mcu",
+          "name": "Marvel (MCU)",
+          "via": [
+            {
+              "universe": "marvel-mcu",
+              "media_type": "movie",
+              "tmdb_id": 533535,
+              "title": "Deadpool & Wolverine",
+              "release_date": "2024-07-24",
+              "released": true,
+              "note": "Deadpool et Wolverine (Fox) entrent dans le MCU, avec de nombreux personnages des films Fox."
+            },
+            {
+              "universe": "marvel-mcu",
+              "media_type": "movie",
+              "tmdb_id": 1003596,
+              "title": "Avengers: Doomsday",
+              "release_date": "2026-12-18",
+              "released": false,
+              "note": "Les X-Men des films Fox (Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer…) participent au film."
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 6,
@@ -1471,9 +1557,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 7621839,
+        "score": 7623239,
         "titles": 13
-      }
+      },
+      "links": []
     },
     {
       "rank": 7,
@@ -1655,9 +1742,42 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 7103451,
+        "score": 7106165,
         "titles": 15
-      }
+      },
+      "links": [
+        {
+          "universe": "arrowverse-dc-sur-la-cw",
+          "name": "Arrowverse (DC sur la CW)",
+          "via": [
+            {
+              "universe": "arrowverse-dc-sur-la-cw",
+              "media_type": "tv",
+              "tmdb_id": 60735,
+              "season": 6,
+              "title": "Flash – Saison 6",
+              "release_date": "2019-10-08",
+              "released": true,
+              "note": "Crossover « Crisis on Infinite Earths » : le Flash des films (Ezra Miller) rencontre celui de la série."
+            }
+          ]
+        },
+        {
+          "universe": "batman",
+          "name": "Batman",
+          "via": [
+            {
+              "universe": "dc",
+              "media_type": "movie",
+              "tmdb_id": 298618,
+              "title": "The Flash",
+              "release_date": "2023-06-14",
+              "released": true,
+              "note": "Le Batman de Michael Keaton (films de Tim Burton) revient aux côtés de Flash."
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 8,
@@ -1934,9 +2054,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 6240490,
+        "score": 6241220,
         "titles": 26
-      }
+      },
+      "links": []
     },
     {
       "rank": 9,
@@ -2126,9 +2247,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 6126921,
+        "score": 6127571,
         "titles": 17
-      }
+      },
+      "links": []
     },
     {
       "rank": 10,
@@ -2243,9 +2365,26 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 5358659,
+        "score": 5359953,
         "titles": 8
-      }
+      },
+      "links": [
+        {
+          "universe": "marvel-mcu",
+          "name": "Marvel (MCU)",
+          "via": [
+            {
+              "universe": "marvel-mcu",
+              "media_type": "movie",
+              "tmdb_id": 634649,
+              "title": "Spider-Man: No Way Home",
+              "release_date": "2021-12-15",
+              "released": true,
+              "note": "Les Spider-Man de Tobey Maguire et Andrew Garfield, et leurs méchants, rejoignent le MCU."
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 11,
@@ -2308,9 +2447,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 4270582,
+        "score": 4271128,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 12,
@@ -2391,9 +2531,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3974338,
+        "score": 3974865,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 13,
@@ -2474,9 +2615,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3967333,
+        "score": 3967854,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 14,
@@ -2629,9 +2771,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3956453,
+        "score": 3957329,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 15,
@@ -2731,9 +2874,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3725822,
+        "score": 3726265,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 16,
@@ -2922,9 +3066,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3693690,
+        "score": 3694103,
         "titles": 9
-      }
+      },
+      "links": []
     },
     {
       "rank": 17,
@@ -3094,9 +3239,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3572623,
+        "score": 3573477,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 18,
@@ -3186,9 +3332,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3488132,
+        "score": 3488628,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 19,
@@ -3330,9 +3477,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3447999,
+        "score": 3448448,
         "titles": 11
-      }
+      },
+      "links": []
     },
     {
       "rank": 20,
@@ -3440,9 +3588,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3416500,
+        "score": 3416974,
         "titles": 8
-      }
+      },
+      "links": []
     },
     {
       "rank": 21,
@@ -3553,9 +3702,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3352003,
+        "score": 3352351,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 22,
@@ -3646,9 +3796,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 3196985,
+        "score": 3199226,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 23,
@@ -3711,9 +3862,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2657718,
+        "score": 2658051,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 24,
@@ -3821,9 +3973,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2625896,
+        "score": 2626221,
         "titles": 8
-      }
+      },
+      "links": []
     },
     {
       "rank": 25,
@@ -3930,9 +4083,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2567041,
+        "score": 2567443,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 26,
@@ -4013,9 +4167,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2562795,
+        "score": 2563199,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 27,
@@ -4132,9 +4287,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2506772,
+        "score": 2507325,
         "titles": 9
-      }
+      },
+      "links": []
     },
     {
       "rank": 28,
@@ -4240,9 +4396,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2471505,
+        "score": 2471851,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 29,
@@ -4323,9 +4480,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2435318,
+        "score": 2435531,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 30,
@@ -4404,9 +4562,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2402034,
+        "score": 2402489,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 31,
@@ -4532,9 +4691,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2278401,
+        "score": 2278600,
         "titles": 10
-      }
+      },
+      "links": []
     },
     {
       "rank": 32,
@@ -4588,9 +4748,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2222795,
+        "score": 2223038,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 33,
@@ -4644,9 +4805,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2219368,
+        "score": 2219704,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 34,
@@ -4727,9 +4889,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2192956,
+        "score": 2193261,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 35,
@@ -4855,9 +5018,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2127218,
+        "score": 2127549,
         "titles": 10
-      }
+      },
+      "links": []
     },
     {
       "rank": 36,
@@ -4937,9 +5101,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 2018543,
+        "score": 2030586,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 37,
@@ -5065,9 +5230,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1934919,
+        "score": 1935148,
         "titles": 10
-      }
+      },
+      "links": []
     },
     {
       "rank": 38,
@@ -5130,9 +5296,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1917189,
+        "score": 1917425,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 39,
@@ -5231,9 +5398,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1832132,
+        "score": 1832405,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 40,
@@ -5314,9 +5482,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1809804,
+        "score": 1810025,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 41,
@@ -5420,9 +5589,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1770018,
+        "score": 1770284,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 42,
@@ -5503,9 +5673,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1730350,
+        "score": 1730538,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 43,
@@ -5568,9 +5739,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1709376,
+        "score": 1709723,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 44,
@@ -5634,9 +5806,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1703968,
+        "score": 1704655,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 45,
@@ -5708,9 +5881,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1700441,
+        "score": 1700591,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 46,
@@ -5798,9 +5972,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1658594,
+        "score": 1658872,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 47,
@@ -5854,9 +6029,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1577713,
+        "score": 1577849,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 48,
@@ -5973,9 +6149,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1570654,
+        "score": 1570896,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 49,
@@ -6104,9 +6281,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1569356,
+        "score": 1569532,
         "titles": 8
-      }
+      },
+      "links": []
     },
     {
       "rank": 50,
@@ -6212,9 +6390,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1555068,
+        "score": 1555275,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 51,
@@ -6288,9 +6467,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1547022,
+        "score": 1547207,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 52,
@@ -6631,9 +6811,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1543553,
+        "score": 1543701,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 53,
@@ -6696,9 +6877,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1529196,
+        "score": 1529324,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 54,
@@ -6806,9 +6988,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1514387,
+        "score": 1515417,
         "titles": 8
-      }
+      },
+      "links": []
     },
     {
       "rank": 55,
@@ -6862,9 +7045,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1482695,
+        "score": 1482929,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 56,
@@ -6961,9 +7145,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1452548,
+        "score": 1452646,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 57,
@@ -7024,9 +7209,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1422159,
+        "score": 1422321,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 58,
@@ -7089,9 +7275,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1398812,
+        "score": 1398957,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 59,
@@ -7246,9 +7433,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1384372,
+        "score": 1384963,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 60,
@@ -7311,9 +7499,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1378553,
+        "score": 1379329,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 61,
@@ -7394,9 +7583,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1357041,
+        "score": 1357169,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 62,
@@ -7466,9 +7656,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1307418,
+        "score": 1307565,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 63,
@@ -7540,9 +7731,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1276729,
+        "score": 1276934,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 64,
@@ -7621,9 +7813,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1271207,
+        "score": 1271454,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 65,
@@ -7686,9 +7879,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1241144,
+        "score": 1241237,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 66,
@@ -7778,9 +7972,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1239796,
+        "score": 1239945,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 67,
@@ -7843,9 +8038,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1237472,
+        "score": 1237617,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 68,
@@ -7975,9 +8171,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1220479,
+        "score": 1220693,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 69,
@@ -8041,9 +8238,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1212298,
+        "score": 1212483,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 70,
@@ -8122,9 +8320,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1196340,
+        "score": 1196459,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 71,
@@ -8398,9 +8597,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1138462,
+        "score": 1138600,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 72,
@@ -8472,9 +8672,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1112710,
+        "score": 1112843,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 73,
@@ -8808,9 +9009,27 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1108720,
+        "score": 1108799,
         "titles": 4
-      }
+      },
+      "links": [
+        {
+          "universe": "dc",
+          "name": "DC",
+          "via": [
+            {
+              "universe": "arrowverse-dc-sur-la-cw",
+              "media_type": "tv",
+              "tmdb_id": 60735,
+              "season": 6,
+              "title": "Flash – Saison 6",
+              "release_date": "2019-10-08",
+              "released": true,
+              "note": "Crossover « Crisis on Infinite Earths » : le Flash des films (Ezra Miller) rencontre celui de la série."
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 74,
@@ -8873,9 +9092,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1094821,
+        "score": 1095023,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 75,
@@ -8929,9 +9149,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1088170,
+        "score": 1088378,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 76,
@@ -9005,9 +9226,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1045875,
+        "score": 1045993,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 77,
@@ -9088,9 +9310,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1044854,
+        "score": 1044998,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 78,
@@ -9264,9 +9487,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 1014302,
+        "score": 1014471,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 79,
@@ -9339,9 +9563,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 990665,
+        "score": 990843,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 80,
@@ -9413,9 +9638,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 989984,
+        "score": 990093,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 81,
@@ -9478,9 +9704,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 953746,
+        "score": 953856,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 82,
@@ -9550,9 +9777,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 952331,
+        "score": 952423,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 83,
@@ -9642,9 +9870,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 948644,
+        "score": 948736,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 84,
@@ -9716,9 +9945,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 933308,
+        "score": 933395,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 85,
@@ -9808,9 +10038,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 910215,
+        "score": 910422,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 86,
@@ -9873,9 +10104,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 900794,
+        "score": 900893,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 87,
@@ -9978,9 +10210,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 896435,
+        "score": 896598,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 88,
@@ -10059,9 +10292,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 891307,
+        "score": 891495,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 89,
@@ -10124,9 +10358,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 881223,
+        "score": 881344,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 90,
@@ -10198,9 +10433,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 879772,
+        "score": 879848,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 91,
@@ -10661,9 +10897,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 843058,
+        "score": 843110,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 92,
@@ -10736,9 +10973,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 836288,
+        "score": 836598,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 93,
@@ -10802,9 +11040,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 826006,
+        "score": 826168,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 94,
@@ -10876,9 +11115,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 812561,
+        "score": 812654,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 95,
@@ -10941,9 +11181,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 810709,
+        "score": 810786,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 96,
@@ -11017,9 +11258,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 809105,
+        "score": 809201,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 97,
@@ -11104,9 +11346,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 782867,
+        "score": 783055,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 98,
@@ -11187,9 +11430,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 766948,
+        "score": 766985,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 99,
@@ -11330,9 +11574,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 751698,
+        "score": 751887,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 100,
@@ -11434,9 +11679,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 746306,
+        "score": 746368,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 101,
@@ -11537,9 +11783,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 722501,
+        "score": 722576,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 102,
@@ -11593,9 +11840,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 708564,
+        "score": 708623,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 103,
@@ -11689,9 +11937,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 680831,
+        "score": 680907,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 104,
@@ -11745,9 +11994,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 654912,
+        "score": 654945,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 105,
@@ -11819,9 +12069,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 646289,
+        "score": 646372,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 106,
@@ -11945,9 +12196,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 633636,
+        "score": 633784,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 107,
@@ -12010,9 +12262,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 629674,
+        "score": 629735,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 108,
@@ -12075,9 +12328,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 619274,
+        "score": 619369,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 109,
@@ -12140,9 +12394,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 613108,
+        "score": 613238,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 110,
@@ -12346,9 +12601,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 600680,
+        "score": 600726,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 111,
@@ -12639,9 +12895,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 587787,
+        "score": 587899,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 112,
@@ -12713,9 +12970,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 576862,
+        "score": 576913,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 113,
@@ -12787,9 +13045,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 575936,
+        "score": 575972,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 114,
@@ -12852,9 +13111,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 563246,
+        "score": 563284,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 115,
@@ -12926,9 +13186,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 556021,
+        "score": 556112,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 116,
@@ -12982,9 +13243,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 493791,
+        "score": 493880,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 117,
@@ -13056,9 +13318,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 472911,
+        "score": 472943,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 118,
@@ -13152,9 +13415,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 440722,
+        "score": 440924,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 119,
@@ -13548,9 +13812,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 439584,
+        "score": 439632,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 120,
@@ -13604,9 +13869,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 439302,
+        "score": 439351,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 121,
@@ -13669,9 +13935,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 422052,
+        "score": 422133,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 122,
@@ -13725,9 +13992,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 421660,
+        "score": 421719,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 123,
@@ -13841,9 +14109,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 418154,
+        "score": 418202,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 124,
@@ -13927,9 +14196,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 416008,
+        "score": 416174,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 125,
@@ -14008,9 +14278,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 407943,
+        "score": 408157,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 126,
@@ -14164,9 +14435,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 391742,
+        "score": 391784,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 127,
@@ -14220,9 +14492,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 388306,
+        "score": 388492,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 128,
@@ -14285,9 +14558,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 371427,
+        "score": 371472,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 129,
@@ -14341,9 +14615,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 338646,
+        "score": 338723,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 130,
@@ -14403,9 +14678,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 326001,
+        "score": 326126,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 131,
@@ -14459,9 +14735,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 325048,
+        "score": 325113,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 132,
@@ -14515,9 +14792,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 321950,
+        "score": 321986,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 133,
@@ -14580,9 +14858,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 317076,
+        "score": 317142,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 134,
@@ -14673,9 +14952,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 303255,
+        "score": 303347,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 135,
@@ -15279,9 +15559,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 294213,
+        "score": 294249,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 136,
@@ -15362,9 +15643,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 256534,
+        "score": 256555,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 137,
@@ -16088,9 +16370,37 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 246271,
+        "score": 246282,
         "titles": 4
-      }
+      },
+      "links": [
+        {
+          "universe": "chicago-one-chicago",
+          "name": "Chicago (One Chicago)",
+          "via": [
+            {
+              "universe": "new-york-law-order",
+              "media_type": "tv",
+              "tmdb_id": 2734,
+              "season": 15,
+              "title": "New York, unité spéciale – Saison 15",
+              "release_date": "2013-09-25",
+              "released": true,
+              "note": "Épisodes croisés avec Chicago Police Department."
+            },
+            {
+              "universe": "chicago-one-chicago",
+              "media_type": "tv",
+              "tmdb_id": 58841,
+              "season": 1,
+              "title": "Chicago Police Department – Saison 1",
+              "release_date": "2014-01-08",
+              "released": true,
+              "note": "Premiers crossovers entre Chicago Police Department et New York, unité spéciale (2014), suivis de plusieurs autres."
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 138,
@@ -16514,9 +16824,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 237003,
+        "score": 237021,
         "titles": 5
-      }
+      },
+      "links": []
     },
     {
       "rank": 139,
@@ -16630,9 +16941,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 235687,
+        "score": 235707,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 140,
@@ -16707,9 +17019,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 234518,
+        "score": 234598,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 141,
@@ -16853,9 +17166,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 219154,
+        "score": 219173,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 142,
@@ -16958,9 +17272,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 201690,
+        "score": 201705,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 143,
@@ -17014,9 +17329,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 196414,
+        "score": 196448,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 144,
@@ -17070,9 +17386,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 191959,
+        "score": 191981,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 145,
@@ -17179,9 +17496,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 190334,
+        "score": 190362,
         "titles": 7
-      }
+      },
+      "links": []
     },
     {
       "rank": 146,
@@ -17635,9 +17953,37 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 168055,
+        "score": 168077,
         "titles": 4
-      }
+      },
+      "links": [
+        {
+          "universe": "new-york-law-order",
+          "name": "New York (Law & Order)",
+          "via": [
+            {
+              "universe": "new-york-law-order",
+              "media_type": "tv",
+              "tmdb_id": 2734,
+              "season": 15,
+              "title": "New York, unité spéciale – Saison 15",
+              "release_date": "2013-09-25",
+              "released": true,
+              "note": "Épisodes croisés avec Chicago Police Department."
+            },
+            {
+              "universe": "chicago-one-chicago",
+              "media_type": "tv",
+              "tmdb_id": 58841,
+              "season": 1,
+              "title": "Chicago Police Department – Saison 1",
+              "release_date": "2014-01-08",
+              "released": true,
+              "note": "Premiers crossovers entre Chicago Police Department et New York, unité spéciale (2014), suivis de plusieurs autres."
+            }
+          ]
+        }
+      ]
     },
     {
       "rank": 147,
@@ -17700,9 +18046,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 158584,
+        "score": 158600,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 148,
@@ -17765,9 +18112,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 70461,
+        "score": 70476,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 149,
@@ -17830,9 +18178,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 65775,
+        "score": 65784,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 150,
@@ -17922,9 +18271,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 63369,
+        "score": 63371,
         "titles": 6
-      }
+      },
+      "links": []
     },
     {
       "rank": 151,
@@ -17987,9 +18337,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 62278,
+        "score": 62291,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 152,
@@ -18052,9 +18403,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 51255,
+        "score": 51262,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 153,
@@ -18138,9 +18490,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 40963,
+        "score": 40971,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 154,
@@ -18205,7 +18558,8 @@
       "popularity": {
         "score": 23181,
         "titles": 3
-      }
+      },
+      "links": []
     },
     {
       "rank": 155,
@@ -18259,9 +18613,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 22870,
+        "score": 22872,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 156,
@@ -18350,9 +18705,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 22103,
+        "score": 22109,
         "titles": 2
-      }
+      },
+      "links": []
     },
     {
       "rank": 157,
@@ -18424,9 +18780,10 @@
       ],
       "announcements": [],
       "popularity": {
-        "score": 10350,
+        "score": 10353,
         "titles": 4
-      }
+      },
+      "links": []
     },
     {
       "rank": 158,
@@ -18570,7 +18927,8 @@
       "popularity": {
         "score": 925,
         "titles": 3
-      }
+      },
+      "links": []
     }
   ]
 }

@@ -93,6 +93,15 @@ Mise à jour automatique une fois par mois (le 1er).
           "released": false
         }
       ],
+      "links": [                    // univers liés par un crossover (voir plus bas)
+        {
+          "universe": "x-men-fox", "name": "X-Men (Fox)",
+          "via": [
+            { "universe": "marvel-mcu", "media_type": "movie", "tmdb_id": 533535, "title": "Deadpool & Wolverine",
+              "release_date": "2024-07-24", "released": true, "note": "..." }
+          ]
+        }
+      ],
       "announcements": [            // projets annoncés pas encore présents sur TMDB (pas d'ID)
         { "title": "...", "release_date": "2028", "date_precision": "year", "note": "..." }
       ]
@@ -103,7 +112,19 @@ Mise à jour automatique une fois par mois (le 1er).
 
 ### Ordre des univers (popularité)
 
-`universes` est trié par `rank`. Le score est la somme des votes IMDb de tous les titres de l'univers (chaque film ou série compté une fois, les saisons partagent les votes de leur série), comme pour les tops. Votes : fichier officiel IMDb `title.ratings.tsv.gz` (datasets.imdbws.com) ; correspondance TMDB → IMDb via Wikidata. Recalcul : `python3 scripts/popularity.py univers.json`, à lancer après chaque mise à jour du fichier ; si une source est indisponible, le script conserve l'ordre précédent et place les nouveaux univers à la fin.
+`universes` est trié par `rank`. Le score est la somme des votes IMDb de tous les titres de l'univers (chaque film ou série compté une fois, les saisons partagent les votes de leur série), comme pour les tops. Votes : fichier officiel IMDb `title.ratings.tsv.gz` (datasets.imdbws.com) ; correspondance TMDB → IMDb via Wikidata. Recalcul : `python3 scripts/popularity.py univers.json` (voir « Après chaque mise à jour ») ; si une source est indisponible, le script conserve l'ordre précédent et place les nouveaux univers à la fin.
+
+### Univers liés (crossovers)
+
+`links` liste, dans les deux sens, les autres univers reliés à celui-ci par un crossover. Chaque lien donne les titres qui font la connexion (`via`, avec l'univers où se trouve ce titre, sa date et une note). Les univers ne sont pas fusionnés.
+
+Exemple : pour être à jour avant Avengers: Doomsday (MCU), suis les `links` du MCU dont un titre `via` sort avant (ou est) Doomsday : X-Men (Fox) et Spider-Man (hors MCU). Les titres de ces univers sortis avant le titre visé sont les rattrapages conseillés.
+
+La liste des liens est maintenue à la main dans `scripts/links.json` (une entrée par paire d'univers) et appliquée par `python3 scripts/links.py univers.json`.
+
+### Après chaque mise à jour de univers.json
+
+Lancer, dans cet ordre : `python3 scripts/links.py univers.json` puis `python3 scripts/popularity.py univers.json`. Tout nouveau crossover confirmé entre deux univers (film ou saison qui fait se rencontrer leurs personnages) s'ajoute dans `scripts/links.json`.
 
 ### Séries : une saison = un item
 
