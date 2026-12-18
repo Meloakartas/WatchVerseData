@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T09:59:18Z",
+  "updated_at": "2026-12-18T09:59:49Z",
   "count": 158,
   "popularity": {
     "method": "Somme des votes IMDb de tous les titres de l'univers (chaque film ou série compté une fois)",
@@ -553,7 +553,8 @@
             }
           ]
         }
-      ]
+      ],
+      "crossover_items": []
     },
     {
       "rank": 2,
@@ -856,7 +857,8 @@
         "score": 12007645,
         "titles": 17
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 3,
@@ -1047,6 +1049,17 @@
             }
           ]
         }
+      ],
+      "crossover_items": [
+        {
+          "universe": "dc",
+          "media_type": "movie",
+          "tmdb_id": 298618,
+          "title": "The Flash",
+          "release_date": "2023-06-14",
+          "released": true,
+          "note": "Le Batman de Michael Keaton (films de Tim Burton) revient aux côtés de Flash."
+        }
       ]
     },
     {
@@ -1195,7 +1208,8 @@
         "score": 9321916,
         "titles": 9
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 5,
@@ -1396,6 +1410,26 @@
             }
           ]
         }
+      ],
+      "crossover_items": [
+        {
+          "universe": "marvel-mcu",
+          "media_type": "movie",
+          "tmdb_id": 533535,
+          "title": "Deadpool & Wolverine",
+          "release_date": "2024-07-24",
+          "released": true,
+          "note": "Deadpool et Wolverine (Fox) entrent dans le MCU, avec de nombreux personnages des films Fox."
+        },
+        {
+          "universe": "marvel-mcu",
+          "media_type": "movie",
+          "tmdb_id": 1003596,
+          "title": "Avengers: Doomsday",
+          "release_date": "2026-12-18",
+          "released": false,
+          "note": "Les X-Men des films Fox (Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer…) participent au film."
+        }
       ]
     },
     {
@@ -1560,7 +1594,8 @@
         "score": 7623239,
         "titles": 13
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 7,
@@ -1776,6 +1811,18 @@
               "note": "Le Batman de Michael Keaton (films de Tim Burton) revient aux côtés de Flash."
             }
           ]
+        }
+      ],
+      "crossover_items": [
+        {
+          "universe": "arrowverse-dc-sur-la-cw",
+          "media_type": "tv",
+          "tmdb_id": 60735,
+          "season": 6,
+          "title": "Flash – Saison 6",
+          "release_date": "2019-10-08",
+          "released": true,
+          "note": "Crossover « Crisis on Infinite Earths » : le Flash des films (Ezra Miller) rencontre celui de la série."
         }
       ]
     },
@@ -2057,7 +2104,8 @@
         "score": 6241220,
         "titles": 26
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 9,
@@ -2250,7 +2298,8 @@
         "score": 6127571,
         "titles": 17
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 10,
@@ -2384,6 +2433,17 @@
             }
           ]
         }
+      ],
+      "crossover_items": [
+        {
+          "universe": "marvel-mcu",
+          "media_type": "movie",
+          "tmdb_id": 634649,
+          "title": "Spider-Man: No Way Home",
+          "release_date": "2021-12-15",
+          "released": true,
+          "note": "Les Spider-Man de Tobey Maguire et Andrew Garfield, et leurs méchants, rejoignent le MCU."
+        }
       ]
     },
     {
@@ -2450,7 +2510,8 @@
         "score": 4271128,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 12,
@@ -2534,7 +2595,8 @@
         "score": 3974865,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 13,
@@ -2618,7 +2680,8 @@
         "score": 3967854,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 14,
@@ -2774,7 +2837,8 @@
         "score": 3957329,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 15,
@@ -2877,7 +2941,8 @@
         "score": 3726265,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 16,
@@ -3069,7 +3134,8 @@
         "score": 3694103,
         "titles": 9
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 17,
@@ -3242,7 +3308,8 @@
         "score": 3573477,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 18,
@@ -3335,7 +3402,8 @@
         "score": 3488628,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 19,
@@ -3480,7 +3548,8 @@
         "score": 3448448,
         "titles": 11
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 20,
@@ -3591,7 +3660,8 @@
         "score": 3416974,
         "titles": 8
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 21,
@@ -3705,7 +3775,8 @@
         "score": 3352351,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 22,
@@ -3799,7 +3870,8 @@
         "score": 3199226,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 23,
@@ -3865,7 +3937,8 @@
         "score": 2658051,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 24,
@@ -3976,7 +4049,8 @@
         "score": 2626221,
         "titles": 8
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 25,
@@ -4086,7 +4160,8 @@
         "score": 2567443,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 26,
@@ -4170,7 +4245,8 @@
         "score": 2563199,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 27,
@@ -4290,7 +4366,8 @@
         "score": 2507325,
         "titles": 9
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 28,
@@ -4399,7 +4476,8 @@
         "score": 2471851,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 29,
@@ -4483,7 +4561,8 @@
         "score": 2435531,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 30,
@@ -4565,7 +4644,8 @@
         "score": 2402489,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 31,
@@ -4694,7 +4774,8 @@
         "score": 2278600,
         "titles": 10
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 32,
@@ -4751,7 +4832,8 @@
         "score": 2223038,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 33,
@@ -4808,7 +4890,8 @@
         "score": 2219704,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 34,
@@ -4892,7 +4975,8 @@
         "score": 2193261,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 35,
@@ -5021,7 +5105,8 @@
         "score": 2127549,
         "titles": 10
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 36,
@@ -5104,7 +5189,8 @@
         "score": 2030586,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 37,
@@ -5233,7 +5319,8 @@
         "score": 1935148,
         "titles": 10
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 38,
@@ -5299,7 +5386,8 @@
         "score": 1917425,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 39,
@@ -5401,7 +5489,8 @@
         "score": 1832405,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 40,
@@ -5485,7 +5574,8 @@
         "score": 1810025,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 41,
@@ -5592,7 +5682,8 @@
         "score": 1770284,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 42,
@@ -5676,7 +5767,8 @@
         "score": 1730538,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 43,
@@ -5742,7 +5834,8 @@
         "score": 1709723,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 44,
@@ -5809,7 +5902,8 @@
         "score": 1704655,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 45,
@@ -5884,7 +5978,8 @@
         "score": 1700591,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 46,
@@ -5975,7 +6070,8 @@
         "score": 1658872,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 47,
@@ -6032,7 +6128,8 @@
         "score": 1577849,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 48,
@@ -6152,7 +6249,8 @@
         "score": 1570896,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 49,
@@ -6284,7 +6382,8 @@
         "score": 1569532,
         "titles": 8
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 50,
@@ -6393,7 +6492,8 @@
         "score": 1555275,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 51,
@@ -6470,7 +6570,8 @@
         "score": 1547207,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 52,
@@ -6814,7 +6915,8 @@
         "score": 1543701,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 53,
@@ -6880,7 +6982,8 @@
         "score": 1529324,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 54,
@@ -6991,7 +7094,8 @@
         "score": 1515417,
         "titles": 8
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 55,
@@ -7048,7 +7152,8 @@
         "score": 1482929,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 56,
@@ -7148,7 +7253,8 @@
         "score": 1452646,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 57,
@@ -7212,7 +7318,8 @@
         "score": 1422321,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 58,
@@ -7278,7 +7385,8 @@
         "score": 1398957,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 59,
@@ -7436,7 +7544,8 @@
         "score": 1384963,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 60,
@@ -7502,7 +7611,8 @@
         "score": 1379329,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 61,
@@ -7586,7 +7696,8 @@
         "score": 1357169,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 62,
@@ -7659,7 +7770,8 @@
         "score": 1307565,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 63,
@@ -7734,7 +7846,8 @@
         "score": 1276934,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 64,
@@ -7816,7 +7929,8 @@
         "score": 1271454,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 65,
@@ -7882,7 +7996,8 @@
         "score": 1241237,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 66,
@@ -7975,7 +8090,8 @@
         "score": 1239945,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 67,
@@ -8041,7 +8157,8 @@
         "score": 1237617,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 68,
@@ -8174,7 +8291,8 @@
         "score": 1220693,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 69,
@@ -8241,7 +8359,8 @@
         "score": 1212483,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 70,
@@ -8323,7 +8442,8 @@
         "score": 1196459,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 71,
@@ -8600,7 +8720,8 @@
         "score": 1138600,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 72,
@@ -8675,7 +8796,8 @@
         "score": 1112843,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 73,
@@ -9029,7 +9151,8 @@
             }
           ]
         }
-      ]
+      ],
+      "crossover_items": []
     },
     {
       "rank": 74,
@@ -9095,7 +9218,8 @@
         "score": 1095023,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 75,
@@ -9152,7 +9276,8 @@
         "score": 1088378,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 76,
@@ -9229,7 +9354,8 @@
         "score": 1045993,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 77,
@@ -9313,7 +9439,8 @@
         "score": 1044998,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 78,
@@ -9490,7 +9617,8 @@
         "score": 1014471,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 79,
@@ -9566,7 +9694,8 @@
         "score": 990843,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 80,
@@ -9641,7 +9770,8 @@
         "score": 990093,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 81,
@@ -9707,7 +9837,8 @@
         "score": 953856,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 82,
@@ -9780,7 +9911,8 @@
         "score": 952423,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 83,
@@ -9873,7 +10005,8 @@
         "score": 948736,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 84,
@@ -9948,7 +10081,8 @@
         "score": 933395,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 85,
@@ -10041,7 +10175,8 @@
         "score": 910422,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 86,
@@ -10107,7 +10242,8 @@
         "score": 900893,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 87,
@@ -10213,7 +10349,8 @@
         "score": 896598,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 88,
@@ -10295,7 +10432,8 @@
         "score": 891495,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 89,
@@ -10361,7 +10499,8 @@
         "score": 881344,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 90,
@@ -10436,7 +10575,8 @@
         "score": 879848,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 91,
@@ -10900,7 +11040,8 @@
         "score": 843110,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 92,
@@ -10976,7 +11117,8 @@
         "score": 836598,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 93,
@@ -11043,7 +11185,8 @@
         "score": 826168,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 94,
@@ -11118,7 +11261,8 @@
         "score": 812654,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 95,
@@ -11184,7 +11328,8 @@
         "score": 810786,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 96,
@@ -11261,7 +11406,8 @@
         "score": 809201,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 97,
@@ -11349,7 +11495,8 @@
         "score": 783055,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 98,
@@ -11433,7 +11580,8 @@
         "score": 766985,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 99,
@@ -11577,7 +11725,8 @@
         "score": 751887,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 100,
@@ -11682,7 +11831,8 @@
         "score": 746368,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 101,
@@ -11786,7 +11936,8 @@
         "score": 722576,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 102,
@@ -11843,7 +11994,8 @@
         "score": 708623,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 103,
@@ -11940,7 +12092,8 @@
         "score": 680907,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 104,
@@ -11997,7 +12150,8 @@
         "score": 654945,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 105,
@@ -12072,7 +12226,8 @@
         "score": 646372,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 106,
@@ -12199,7 +12354,8 @@
         "score": 633784,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 107,
@@ -12265,7 +12421,8 @@
         "score": 629735,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 108,
@@ -12331,7 +12488,8 @@
         "score": 619369,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 109,
@@ -12397,7 +12555,8 @@
         "score": 613238,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 110,
@@ -12604,7 +12763,8 @@
         "score": 600726,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 111,
@@ -12898,7 +13058,8 @@
         "score": 587899,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 112,
@@ -12973,7 +13134,8 @@
         "score": 576913,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 113,
@@ -13048,7 +13210,8 @@
         "score": 575972,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 114,
@@ -13114,7 +13277,8 @@
         "score": 563284,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 115,
@@ -13189,7 +13353,8 @@
         "score": 556112,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 116,
@@ -13246,7 +13411,8 @@
         "score": 493880,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 117,
@@ -13321,7 +13487,8 @@
         "score": 472943,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 118,
@@ -13418,7 +13585,8 @@
         "score": 440924,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 119,
@@ -13815,7 +13983,8 @@
         "score": 439632,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 120,
@@ -13872,7 +14041,8 @@
         "score": 439351,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 121,
@@ -13938,7 +14108,8 @@
         "score": 422133,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 122,
@@ -13995,7 +14166,8 @@
         "score": 421719,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 123,
@@ -14112,7 +14284,8 @@
         "score": 418202,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 124,
@@ -14199,7 +14372,8 @@
         "score": 416174,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 125,
@@ -14281,7 +14455,8 @@
         "score": 408157,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 126,
@@ -14438,7 +14613,8 @@
         "score": 391784,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 127,
@@ -14495,7 +14671,8 @@
         "score": 388492,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 128,
@@ -14561,7 +14738,8 @@
         "score": 371472,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 129,
@@ -14618,7 +14796,8 @@
         "score": 338723,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 130,
@@ -14681,7 +14860,8 @@
         "score": 326126,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 131,
@@ -14738,7 +14918,8 @@
         "score": 325113,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 132,
@@ -14795,7 +14976,8 @@
         "score": 321986,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 133,
@@ -14861,7 +15043,8 @@
         "score": 317142,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 134,
@@ -14955,7 +15138,8 @@
         "score": 303347,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 135,
@@ -15562,7 +15746,8 @@
         "score": 294249,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 136,
@@ -15646,7 +15831,8 @@
         "score": 256555,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 137,
@@ -16400,6 +16586,18 @@
             }
           ]
         }
+      ],
+      "crossover_items": [
+        {
+          "universe": "chicago-one-chicago",
+          "media_type": "tv",
+          "tmdb_id": 58841,
+          "season": 1,
+          "title": "Chicago Police Department – Saison 1",
+          "release_date": "2014-01-08",
+          "released": true,
+          "note": "Premiers crossovers entre Chicago Police Department et New York, unité spéciale (2014), suivis de plusieurs autres."
+        }
       ]
     },
     {
@@ -16827,7 +17025,8 @@
         "score": 237021,
         "titles": 5
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 139,
@@ -16944,7 +17143,8 @@
         "score": 235707,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 140,
@@ -17022,7 +17222,8 @@
         "score": 234598,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 141,
@@ -17169,7 +17370,8 @@
         "score": 219173,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 142,
@@ -17275,7 +17477,8 @@
         "score": 201705,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 143,
@@ -17332,7 +17535,8 @@
         "score": 196448,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 144,
@@ -17389,7 +17593,8 @@
         "score": 191981,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 145,
@@ -17499,7 +17704,8 @@
         "score": 190362,
         "titles": 7
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 146,
@@ -17983,6 +18189,18 @@
             }
           ]
         }
+      ],
+      "crossover_items": [
+        {
+          "universe": "new-york-law-order",
+          "media_type": "tv",
+          "tmdb_id": 2734,
+          "season": 15,
+          "title": "New York, unité spéciale – Saison 15",
+          "release_date": "2013-09-25",
+          "released": true,
+          "note": "Épisodes croisés avec Chicago Police Department."
+        }
       ]
     },
     {
@@ -18049,7 +18267,8 @@
         "score": 158600,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 148,
@@ -18115,7 +18334,8 @@
         "score": 70476,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 149,
@@ -18181,7 +18401,8 @@
         "score": 65784,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 150,
@@ -18274,7 +18495,8 @@
         "score": 63371,
         "titles": 6
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 151,
@@ -18340,7 +18562,8 @@
         "score": 62291,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 152,
@@ -18406,7 +18629,8 @@
         "score": 51262,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 153,
@@ -18493,7 +18717,8 @@
         "score": 40971,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 154,
@@ -18559,7 +18784,8 @@
         "score": 23181,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 155,
@@ -18616,7 +18842,8 @@
         "score": 22872,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 156,
@@ -18708,7 +18935,8 @@
         "score": 22109,
         "titles": 2
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 157,
@@ -18783,7 +19011,8 @@
         "score": 10353,
         "titles": 4
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     },
     {
       "rank": 158,
@@ -18928,7 +19157,8 @@
         "score": 925,
         "titles": 3
       },
-      "links": []
+      "links": [],
+      "crossover_items": []
     }
   ]
 }

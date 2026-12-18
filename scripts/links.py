@@ -34,5 +34,13 @@ for l in json.load(open(LINKS, encoding='utf-8')):
     b['links'].append({'universe': a['id'], 'name': a['name'], 'via': via})
 for u in data['universes']:
     u['links'].sort(key=lambda x: x['universe'])
+    # titres d'autres univers qui font le lien : à insérer à leur date dans la liste de cet univers
+    seen, cx = set(), []
+    for l in u['links']:
+        for v in l['via']:
+            k = (v['media_type'], v['tmdb_id'], v.get('season'))
+            if v['universe'] != u['id'] and k not in seen:
+                seen.add(k); cx.append(v)
+    u['crossover_items'] = sorted(cx, key=lambda e: e['release_date'] or '9999')
 json.dump(data, open(PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 print({u['id']: [x['universe'] for x in u['links']] for u in data['universes'] if u['links']})

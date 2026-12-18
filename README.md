@@ -102,6 +102,10 @@ Mise à jour automatique une fois par mois (le 1er).
           ]
         }
       ],
+      "crossover_items": [          // titres d'AUTRES univers à insérer à leur date dans la liste de celui-ci
+        { "universe": "marvel-mcu", "media_type": "movie", "tmdb_id": 634649, "title": "Spider-Man: No Way Home",
+          "release_date": "2021-12-15", "released": true, "note": "..." }
+      ],
       "announcements": [            // projets annoncés pas encore présents sur TMDB (pas d'ID)
         { "title": "...", "release_date": "2028", "date_precision": "year", "note": "..." }
       ]
@@ -119,6 +123,12 @@ Mise à jour automatique une fois par mois (le 1er).
 `links` liste, dans les deux sens, les autres univers reliés à celui-ci par un crossover. Chaque lien donne les titres qui font la connexion (`via`, avec l'univers où se trouve ce titre, sa date et une note). Les univers ne sont pas fusionnés.
 
 Exemple : pour être à jour avant Avengers: Doomsday (MCU), suis les `links` du MCU dont un titre `via` sort avant (ou est) Doomsday : X-Men (Fox) et Spider-Man (hors MCU). Les titres de ces univers sortis avant le titre visé sont les rattrapages conseillés.
+
+#### Affichage conseillé dans l'appli
+
+- **Fiche d'un univers, en bas : section « Univers liés »**. Une carte par entrée de `links`, avec le nom, l'affiche de l'univers lié (même règle que sur la page Univers) et « via » suivi du ou des titres. Un appui ouvre la fiche de cet univers.
+- **Dans la grille de l'univers : titres croisés**. Insère les entrées de `crossover_items` à leur `release_date` parmi les `items`, avec un badge (ex. « Crossover · MCU »). Exemple : Spider-Man: No Way Home apparaît en 2021 dans la grille Spider-Man (hors MCU), et Deadpool & Wolverine en 2024 dans celle des X-Men. Un appui ouvre la fiche TMDB du titre (`/movie/{id}` ou `/tv/{id}/season/{n}`). Conseil : ne les compte pas dans le pourcentage de progression de l'univers, puisqu'ils appartiennent à un autre.
+- **« Que voir avant X ? »** : prends les `links` de l'univers de X dont un titre `via` sort avant ou avec X ; les titres de ces univers liés sortis avant X sont les rattrapages.
 
 La liste des liens est maintenue à la main dans `scripts/links.json` (une entrée par paire d'univers) et appliquée par `python3 scripts/links.py univers.json`.
 
