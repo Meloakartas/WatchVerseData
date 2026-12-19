@@ -14,20 +14,23 @@ U = {u['id']: u for u in data['universes']}
 items = {}
 for u in data['universes']:
     for i in u['items']:
-        items[(i['media_type'], i['tmdb_id'], i.get('season'))] = (u['id'], i)
+        items[(i['media_type'], i['tmdb_id'])] = (u['id'], i)
 for u in data['universes']:
     u['links'] = []
 for l in json.load(open(LINKS, encoding='utf-8')):
     a, b = U[l['a']], U[l['b']]
     via = []
     for v in l['via']:
-        found = items.get((v['media_type'], v['tmdb_id'], v.get('season')))
+        found = items.get((v['media_type'], v['tmdb_id']))
         if not found:
             raise SystemExit(f'titre introuvable dans univers.json : {v}')
         uid, it = found
         e = {'universe': uid, 'media_type': it['media_type'], 'tmdb_id': it['tmdb_id']}
-        if it.get('season'): e['season'] = it['season']
-        e.update({'title': it['title'], 'release_date': it['release_date'], 'released': it['released'], 'note': v['note']})
+        title, rd, rel = it['title'], it['release_date'], it['released']
+        if v.get('season'):
+            e['season'] = v['season']; title = f"{title} – Saison {v['season']}"
+            rd, rel = v['release_date'], v['release_date'] <= __import__('datetime').date.today().isoformat()
+        e.update({'title': title, 'release_date': rd, 'released': rel, 'note': v['note']})
         via.append(e)
     via.sort(key=lambda e: e['release_date'] or '9999')
     a['links'].append({'universe': b['id'], 'name': b['name'], 'via': via})

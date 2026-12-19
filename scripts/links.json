@@ -1,14 +1,73 @@
 [
-  {"a": "marvel-mcu", "b": "spider-man-hors-mcu",
-   "via": [{"media_type": "movie", "tmdb_id": 634649, "note": "Les Spider-Man de Tobey Maguire et Andrew Garfield, et leurs méchants, rejoignent le MCU."}]},
-  {"a": "marvel-mcu", "b": "x-men-fox",
-   "via": [{"media_type": "movie", "tmdb_id": 533535, "note": "Deadpool et Wolverine (Fox) entrent dans le MCU, avec de nombreux personnages des films Fox."},
-           {"media_type": "movie", "tmdb_id": 1003596, "note": "Les X-Men des films Fox (Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer…) participent au film."}]},
-  {"a": "dc", "b": "batman",
-   "via": [{"media_type": "movie", "tmdb_id": 298618, "note": "Le Batman de Michael Keaton (films de Tim Burton) revient aux côtés de Flash."}]},
-  {"a": "dc", "b": "arrowverse-dc-sur-la-cw",
-   "via": [{"media_type": "tv", "tmdb_id": 60735, "season": 6, "note": "Crossover « Crisis on Infinite Earths » : le Flash des films (Ezra Miller) rencontre celui de la série."}]},
-  {"a": "chicago-one-chicago", "b": "new-york-law-order",
-   "via": [{"media_type": "tv", "tmdb_id": 58841, "season": 1, "note": "Premiers crossovers entre Chicago Police Department et New York, unité spéciale (2014), suivis de plusieurs autres."},
-           {"media_type": "tv", "tmdb_id": 2734, "season": 15, "note": "Épisodes croisés avec Chicago Police Department."}]}
+  {
+    "a": "marvel-mcu",
+    "b": "spider-man-hors-mcu",
+    "via": [
+      {
+        "media_type": "movie",
+        "tmdb_id": 634649,
+        "note": "Les Spider-Man de Tobey Maguire et Andrew Garfield, et leurs méchants, rejoignent le MCU."
+      }
+    ]
+  },
+  {
+    "a": "marvel-mcu",
+    "b": "x-men-fox",
+    "via": [
+      {
+        "media_type": "movie",
+        "tmdb_id": 533535,
+        "note": "Deadpool et Wolverine (Fox) entrent dans le MCU, avec de nombreux personnages des films Fox."
+      },
+      {
+        "media_type": "movie",
+        "tmdb_id": 1003596,
+        "note": "Les X-Men des films Fox (Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer…) participent au film."
+      }
+    ]
+  },
+  {
+    "a": "dc",
+    "b": "batman",
+    "via": [
+      {
+        "media_type": "movie",
+        "tmdb_id": 298618,
+        "note": "Le Batman de Michael Keaton (films de Tim Burton) revient aux côtés de Flash."
+      }
+    ]
+  },
+  {
+    "a": "dc",
+    "b": "arrowverse-dc-sur-la-cw",
+    "via": [
+      {
+        "media_type": "tv",
+        "tmdb_id": 60735,
+        "season": 6,
+        "note": "Crossover « Crisis on Infinite Earths » : le Flash des films (Ezra Miller) rencontre celui de la série.",
+        "release_date": "2019-10-08"
+      }
+    ]
+  },
+  {
+    "a": "chicago-one-chicago",
+    "b": "new-york-law-order",
+    "via": [
+      {
+        "media_type": "tv",
+        "tmdb_id": 58841,
+        "season": 1,
+        "note": "Premiers crossovers entre Chicago Police Department et New York, unité spéciale (2014), suivis de plusieurs autres.",
+        "release_date": "2014-01-08"
+      },
+      {
+        "media_type": "tv",
+        "tmdb_id": 2734,
+        "season": 15,
+        "note": "Épisodes croisés avec Chicago Police Department.",
+        "release_date": "2013-09-25"
+      }
+    ]
+  }
 ]

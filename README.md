@@ -48,7 +48,7 @@ Mise à jour automatique une fois par mois (le 1er).
 
 ```json
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "updated_at": "...",
   "count": 158,
   "popularity": { "method": "...", "source": "...", "computed_on": "2026-12-17" },
@@ -70,27 +70,27 @@ Mise à jour automatique une fois par mois (le 1er).
       "first_release_date": "2001-12-05",
       "last_release_date": "2022-04-13",
       "next_release": { "media_type": "tv", "tmdb_id": 224377, "title": "...", "release_date": "2026-12-25", "date_precision": "day" },
-      "counts": { "movies": 12, "tv_series": 1, "tv_seasons": 1, "upcoming": 1 },
+      "counts": { "movies": 12, "tv_series": 1, "upcoming": 1 },
       "items": [
         {
           "order": 1,                 // ordre chronologique de sortie (films et saisons mélangés)
           "media_type": "movie",
           "tmdb_id": 671,
           "title": "Harry Potter à l'école des sorciers",
-          "release_date": "2001-12-05",   // "YYYY-MM-DD", "YYYY" ou null
-          "date_precision": "day",        // "day", "year" ou "unknown"
-          "released": true,               // true, false, ou null si inconnu
+          "release_date": "2001-12-05",   // "YYYY-MM-DD" ou "YYYY"
+          "date_precision": "day",        // "day" ou "year"
+          "released": true,
           "note": "..."                   // optionnel
         },
         {
           "order": 13,
           "media_type": "tv",
-          "tmdb_id": 224377,              // ID de la SÉRIE TMDB
-          "season": 1,                    // numéro de saison TMDB
-          "title": "Harry Potter (série HBO) – Saison 1",
-          "release_date": "2026-12-25",
+          "tmdb_id": 211684,              // ID de la SÉRIE TMDB (une entrée par série)
+          "title": "Daryl Dixon",
+          "release_date": "2023-09-10",   // première diffusion de la série
           "date_precision": "day",
-          "released": false
+          "released": true,
+          "upcoming_season": { "season": 4, "release_date": "2027-02-21", "date_precision": "day", "note": "..." }  // optionnel
         }
       ],
       "links": [                    // univers liés par un crossover (voir plus bas)
@@ -127,7 +127,7 @@ Exemple : pour être à jour avant Avengers: Doomsday (MCU), suis les `links` du
 #### Affichage conseillé dans l'appli
 
 - **Fiche d'un univers, en bas : section « Univers liés »**. Une carte par entrée de `links`, avec le nom, l'affiche de l'univers lié (même règle que sur la page Univers) et « via » suivi du ou des titres. Un appui ouvre la fiche de cet univers.
-- **Dans la grille de l'univers : titres croisés**. Insère les entrées de `crossover_items` à leur `release_date` parmi les `items`, avec un badge (ex. « Crossover · MCU »). Exemple : Spider-Man: No Way Home apparaît en 2021 dans la grille Spider-Man (hors MCU), et Deadpool & Wolverine en 2024 dans celle des X-Men. Un appui ouvre la fiche TMDB du titre (`/movie/{id}` ou `/tv/{id}/season/{n}`). Conseil : ne les compte pas dans le pourcentage de progression de l'univers, puisqu'ils appartiennent à un autre.
+- **Dans la grille de l'univers : titres croisés**. Insère les entrées de `crossover_items` à leur `release_date` parmi les `items`, avec un badge (ex. « Crossover · MCU »). Exemple : Spider-Man: No Way Home apparaît en 2021 dans la grille Spider-Man (hors MCU), et Deadpool & Wolverine en 2024 dans celle des X-Men. Un appui ouvre la fiche TMDB du titre (`/movie/{id}`, ou `/tv/{id}/season/{season}` quand l'entrée a un champ `season`). Conseil : ne les compte pas dans le pourcentage de progression de l'univers, puisqu'ils appartiennent à un autre.
 - **« Que voir avant X ? »** : prends les `links` de l'univers de X dont un titre `via` sort avant ou avec X ; les titres de ces univers liés sortis avant X sont les rattrapages.
 
 La liste des liens est maintenue à la main dans `scripts/links.json` (une entrée par paire d'univers) et appliquée par `python3 scripts/links.py univers.json`.
@@ -136,11 +136,11 @@ La liste des liens est maintenue à la main dans `scripts/links.json` (une entr�
 
 Lancer, dans cet ordre : `python3 scripts/links.py univers.json` puis `python3 scripts/popularity.py univers.json`. Tout nouveau crossover confirmé entre deux univers (film ou saison qui fait se rencontrer leurs personnages) s'ajoute dans `scripts/links.json`.
 
-### Séries : une saison = un item
+### Séries : saisons lues sur TMDB
 
-Chaque saison d'une série est un item séparé (`media_type: "tv"`, `tmdb_id` de la série, `season`), placé à sa date dans l'ordre chronologique de l'univers, entre les films. Détails TMDB : `GET /3/tv/{tmdb_id}/season/{season}` (date `air_date`, `poster_path` de la saison, sinon celui de la série via `/3/tv/{tmdb_id}`). Pour regrouper à l'affichage, les saisons consécutives d'une même série ont le même `tmdb_id`.
+Une série n'apparaît qu'une fois dans `items` (`media_type: "tv"`), à la date de sa première diffusion. Les saisons, leurs dates et leurs affiches se lisent sur TMDB, qui fait foi : `GET /3/tv/{tmdb_id}` (tableau `seasons` avec `season_number`, `air_date`, `poster_path` ; ignore la saison 0 « spéciaux »), puis `GET /3/tv/{tmdb_id}/season/{n}` si besoin du détail. Pour un ordre chronologique fin, l'appli peut remplacer l'entrée de la série par une entrée par saison, triée par `air_date` parmi les films.
 
-Quand `release_date` est null (date pas encore trouvée), prends `air_date` de la saison sur TMDB ; si TMDB ne connaît pas cette saison, masque l'item. La veille mensuelle complète ces dates au fil du temps.
+`upcoming_season` (optionnel) signale une saison annoncée avec sa date, même si TMDB ne l'a pas encore ; `next_release` de l'univers en tient compte (avec un champ `season`).
 
 ### Affiche d'un univers
 
