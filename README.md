@@ -50,7 +50,7 @@ Mise à jour automatique une fois par mois (le 1er).
 {
   "schema_version": 3,
   "updated_at": "...",
-  "count": 158,
+  "count": 209,
   "popularity": { "method": "...", "source": "...", "computed_on": "2026-12-17" },
   "universes": [                                 // triés par popularité décroissante
     {
@@ -132,7 +132,20 @@ Exemple : pour être à jour avant Avengers: Doomsday (MCU), suis les `links` du
 
 La liste des liens est maintenue à la main dans `scripts/links.json` (une entrée par paire d'univers) et appliquée par `python3 scripts/links.py univers.json`.
 
-### Après chaque mise à jour de univers.json
+### Quels univers sont inclus
+
+La liste est impartiale et ne dépend d'aucune bibliothèque personnelle. Un univers est une saga ou une franchise que Wikidata décrit comme telle (propriétés « fait partie de la série » P179 ou « franchise » P8345), qui compte au moins 2 titres sur TMDB et dont les titres cumulent au moins **300 000 votes IMDb**.
+
+Corrections manuelles appliquées :
+- on écarte les simples catalogues (filmographies de studio, listes, « classiques Disney »…), les trilogies purement thématiques d'un réalisateur (Trois couleurs, trilogie Cornetto…) et les remakes d'une même œuvre sans continuité ;
+- on écarte les documentaires, making-of, courts-métrages promotionnels et web-séries, sauf quand les courts-métrages sont l'œuvre principale (Wallace et Gromit) ;
+- un même univers éclaté en plusieurs fiches Wikidata est fusionné (Dragon Ball, nouveau DCU rangé dans DC) ;
+- une grande franchise absente de Wikidata est gardée si elle dépasse le seuil (Gladiator, Conjuring, Le Roi lion…) ;
+- un titre sans date connue n'est pas ajouté tant qu'il n'a pas de date.
+
+Lors de la mise à jour mensuelle : ajouter un univers qui atteint le seuil, retirer un univers qui passe nettement sous le seuil, puis lancer `scripts/links.py` et `scripts/popularity.py`.
+
+## Après chaque mise à jour de univers.json
 
 Lancer, dans cet ordre : `python3 scripts/links.py univers.json` puis `python3 scripts/popularity.py univers.json`. Tout nouveau crossover confirmé entre deux univers (film ou saison qui fait se rencontrer leurs personnages) s'ajoute dans `scripts/links.json`.
 

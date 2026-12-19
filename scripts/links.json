@@ -51,22 +51,29 @@
     ]
   },
   {
-    "a": "chicago-one-chicago",
-    "b": "new-york-law-order",
+    "a": "vendredi-13",
+    "b": "les-griffes-de-la-nuit",
     "via": [
       {
-        "media_type": "tv",
-        "tmdb_id": 58841,
-        "season": 1,
-        "note": "Premiers crossovers entre Chicago Police Department et New York, unité spéciale (2014), suivis de plusieurs autres.",
-        "release_date": "2014-01-08"
+        "media_type": "movie",
+        "tmdb_id": 6466,
+        "note": "Jason Voorhees affronte Freddy Krueger : les deux sagas se rejoignent."
+      }
+    ]
+  },
+  {
+    "a": "marvel-mcu",
+    "b": "univers-spider-man-sony",
+    "via": [
+      {
+        "media_type": "movie",
+        "tmdb_id": 580489,
+        "note": "Scène post-générique : Eddie Brock et Venom sont transportés dans le MCU."
       },
       {
-        "media_type": "tv",
-        "tmdb_id": 2734,
-        "season": 15,
-        "note": "Épisodes croisés avec Chicago Police Department.",
-        "release_date": "2013-09-25"
+        "media_type": "movie",
+        "tmdb_id": 634649,
+        "note": "Scène post-générique : suite du passage d'Eddie Brock et Venom dans le MCU."
       }
     ]
   }
