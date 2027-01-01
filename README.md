@@ -143,7 +143,9 @@ Corrections manuelles appliquées :
 - une grande franchise absente de Wikidata est gardée si elle dépasse le seuil (Gladiator, Conjuring, Le Roi lion…) ;
 - un titre sans date connue n'est pas ajouté tant qu'il n'a pas de date.
 
-Lors de la mise à jour mensuelle : ajouter un univers qui atteint le seuil, retirer un univers qui passe nettement sous le seuil, puis lancer `scripts/links.py` et `scripts/popularity.py`.
+Lors de la mise à jour mensuelle : ajouter un univers qui atteint le seuil, puis lancer `scripts/links.py` et `scripts/popularity.py`.
+
+**Ne jamais retirer un univers automatiquement.** Les votes IMDb se cumulent : un score qui baisse vient presque toujours d'une erreur de calcul (ID IMDb manquant ou modifié sur Wikidata, par exemple). Dans ce cas, garder l'univers et signaler la baisse dans le bilan ; seul le propriétaire du dépôt décide d'un retrait.
 
 ## Après chaque mise à jour de univers.json
 
