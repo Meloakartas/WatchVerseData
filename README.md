@@ -44,6 +44,16 @@ Mise à jour automatique une fois par mois (le 1er).
 }
 ```
 
+### Mise à jour des tops
+
+La source est la liste Top 250 d'IMDb telle quelle ([films](https://www.imdb.com/chart/top/), [séries](https://www.imdb.com/chart/toptv/)). On reporte uniquement ses vrais changements : entrées, sorties, changements d'ordre.
+
+- **Ne jamais recalculer l'ordre** à partir des notes et des votes : IMDb ne publie pas toute sa formule, et le résultat s'écarte de la vraie liste.
+- **Ne jamais déplacer, ajouter ou retirer un titre d'après un article ou une recherche.** Seule une copie complète et datée de la liste IMDb fait foi.
+- IMDb refuse la lecture automatique depuis le cloud (403) : ne pas contourner. La copie est fournie par le propriétaire du dépôt (les deux pages enregistrées depuis son navigateur).
+- Sans copie plus récente que le `updated_at` des tops, laisser `top_films.json` et `top_series.json` inchangés et le dire dans le bilan.
+- Avec une copie : comparer par `imdb_id`, reprendre l'ordre, les notes et les votes de la liste, trouver le `tmdb_id` des entrées, puis renuméroter `rank`. Un titre sans page TMDB est omis (le top séries compte donc moins de 250 titres).
+
 ## univers.json
 
 ```json
