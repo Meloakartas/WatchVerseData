@@ -52,7 +52,9 @@ La source est la liste Top 250 d'IMDb telle quelle ([films](https://www.imdb.com
 - **Ne jamais déplacer, ajouter ou retirer un titre d'après un article ou une recherche.** Seule une copie complète et datée de la liste IMDb fait foi.
 - IMDb refuse la lecture automatique depuis le cloud (403) : ne pas contourner. La copie est fournie par le propriétaire du dépôt (les deux pages enregistrées depuis son navigateur).
 - Sans copie plus récente que le `updated_at` des tops, laisser `top_films.json` et `top_series.json` inchangés et le dire dans le bilan.
-- Avec une copie : comparer par `imdb_id`, reprendre l'ordre, les notes et les votes de la liste, trouver le `tmdb_id` des entrées, puis renuméroter `rank`. Un titre sans page TMDB est omis (le top séries compte donc moins de 250 titres).
+- Avec une copie : comparer par `imdb_id`, reprendre l'ordre, les notes et les votes de la liste, trouver le `tmdb_id` des entrées, puis renuméroter `rank`. Les votes affichés sur la page sont arrondis : prendre le nombre exact dans `title.ratings.tsv.gz` (datasets.imdbws.com).
+- Quand plusieurs fiches IMDb correspondent à une même série TMDB (Dragon Ball Z, La Vipère noire…), garder seulement la mieux classée. Le top séries compte donc moins de 250 titres.
+- **Rappel à chaque bilan mensuel** : donner la date de la dernière liste reçue (`updated_at` des tops) et rappeler au propriétaire qu'il peut enregistrer les deux pages ci-dessus (Ctrl+S) et les déposer dans le projet pour rafraîchir les tops. Il le fait de temps en temps, pas forcément chaque mois.
 
 ## univers.json
 
